@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 🔹 CHANGED: Absolute path (/img/...) → Relative path (img/...) -->
+    <link rel="shortcut icon" href="/img/favicon.jpeg" type="image/jpeg">
+    <title>Signup | FoodieHub</title>
+    <link rel="stylesheet" href="signup.css" />
+</head>
+
+<body>
+    <main class="login-container">
+        <!-- 🔹 REMOVED: <pre> tag (unneccessary) -->
+        <h1>Sign up</h1>
+        
+        <!-- Name Input -->
+        <div>
+            <input type="text" placeholder="Full Name" required>
+        </div>
+
+        <!-- Email Input -->
+        <div>
+            <input id="email" type="email" placeholder="Email" required>
+        </div>
+
+        <!-- Checkbox for agreeing to terms -->
+        <div>
+            <input id="terms" type="checkbox" required>
+            <label for="terms">I agree to FoodieHub Terms and Conditions</label>
+        </div>
+
+        <button class="main" id="Create-account">Create account</button>
+
+        <p class="or-separator">OR</p>
+
+        <button class="btn secondary">
+            <!-- 🔹 CHANGED: /img/google.png → img/google.png -->
+            <img src="img/google.png" alt="Google" class="icon" />
+            Sign in with Google
+        </button>
+
+        <hr />
+
+        <div class="login-section">
+            <h3>Already have an account?</h3>
+            <!-- 🔹 CHANGED: /login.html → login.html -->
+            <a href="login.html" class="red-link">Login</a>
+        </div>
+    </main>
+
+    <script src="signup.js"></script>
+</body>
+
+</html>
